@@ -107,7 +107,3 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=murtazakafka&color=6C63FF&style=flat-square" alt="Profile Views">
 </p>
-
-<p align="center">
-  <i>"Working on creating a compiler that recognizes both biological and non-organic algorithms."</i>
-</p>
